@@ -32,5 +32,4 @@
       facet_grid(backend ~ format)
 #+END_SRC
 
-#+RESULTS:
 [[file:perf.png]]
